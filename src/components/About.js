@@ -25,13 +25,13 @@ export default function About() {
             {/* Verbatim Body Copy */}
             <div className="space-y-6 text-slate-300 font-sans text-base leading-relaxed">
               <p>
-                FormaMUN is more than a conference—it is a platform designed to develop the next generation of leaders through disciplined debate, thoughtful collaboration, and professional conduct.
+                FormaMUN is a platform designed to develop the next generation of leaders through structured debate, thoughtful collaboration, and professional conduct.
               </p>
               <p>
-                Inspired by the concepts of architecture and professionalism, our conference encourages delegates to approach global challenges with precision, creativity, and purpose. Every speech, resolution, and negotiation contributes to building solutions that can withstand the complexities of today's interconnected world.
+                Inspired by the concepts of architecture, our conference encourages delegates to approach global challenges with precision, creativity, and structure. Every speech, resolution, and negotiation contributes to building solutions that can withstand the complexities of today's interconnected world.
               </p>
               <p>
-                Through immersive committee experiences, delegates strengthen their abilities in diplomacy, research, leadership, and public speaking while engaging with some of the most pressing international issues of our time.
+                Delegates learn to take stands on pressing matters, whether others agree or not, strengthen their abilities in diplomacy, research, leadership, and public speaking while engaging with some of the most pressing international issues of our time.
               </p>
             </div>
             
