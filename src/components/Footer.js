@@ -91,7 +91,7 @@ export default function Footer() {
         {/* Creator Signature Section */}
         <div className="mt-12 pt-8 border-t border-slate-900/80 flex flex-col items-center justify-center text-center group">
           <span className="text-[9px] font-mono tracking-[0.4em] uppercase text-slate-500 mb-2 group-hover:text-[#E2C799]/50 transition-colors duration-300">
-            DESIGNED & DEVELOPED BY
+             
           </span>
           <p className="font-serif text-3xl sm:text-4xl md:text-5xl tracking-widest text-[#E2C799] gold-text-glow font-bold uppercase transition-transform duration-500 hover:scale-[1.02] mb-6">
             Made By Adam Khudair
