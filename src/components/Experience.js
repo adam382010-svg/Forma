@@ -36,7 +36,7 @@ export default function Experience() {
 
             {/* Verbatim Copy */}
             <p className="font-serif text-lg md:text-xl text-slate-200 leading-relaxed max-w-3xl mb-12 italic">
-              "Every committee session is designed to reflect the values at the heart of our conference. Delegates are expected to demonstrate professionalism in their preparation, conduct, and engagement while embracing creativity and innovation in their solutions. At FormaMUN, diplomacy is not simply discussed—it is practiced, refined, and elevated."
+              “Greatness in the MUN isn't announced, it’s built - pure discipline is what is shaping what will be your greatest experience ever”
             </p>
 
             {/* Visual core values representation */}
