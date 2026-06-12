@@ -18,6 +18,11 @@ export const metadata = {
   description: "FormaMUN is a student-led Model United Nations conference in Riyadh, Saudi Arabia, founded on the principles of structure, innovation, and professionalism. Register TBD.",
   keywords: ["FormaMUN", "Model United Nations", "MUN Riyadh", "Saudi Arabia MUN", "Diplomacy", "Student Leadership"],
   authors: [{ name: "FormaMUN Secretariat" }],
+  icons: {
+    icon: "/logo.png",
+    shortcut: "/logo.png",
+    apple: "/logo.png",
+  },
 };
 
 export const viewport = {

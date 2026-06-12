@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import Image from "next/image";
 import { Menu, X } from "lucide-react";
 
 export default function Navbar() {
@@ -39,81 +40,16 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between">
         {/* Left: Brand Logo & Typography */}
         <a href="#" className="flex items-center group">
-          {/* Laurel & Globe SVG logo */}
-          <div className="relative w-10 h-10 flex items-center justify-center mr-3 transition-transform duration-500 group-hover:scale-105">
-            <svg
-              className="w-full h-full text-[#E2C799] drop-shadow-[0_0_8px_rgba(226,199,153,0.3)]"
-              viewBox="0 0 100 100"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              {/* Globe */}
-              <circle
-                cx="50"
-                cy="50"
-                r="28"
-                stroke="currentColor"
-                strokeWidth="1"
-                strokeDasharray="2 2"
-                className="opacity-70"
-              />
-              <path
-                d="M50 22C57 32 57 48 50 78"
-                stroke="currentColor"
-                strokeWidth="1"
-                className="opacity-70"
-              />
-              <path
-                d="M50 22C43 32 43 48 50 78"
-                stroke="currentColor"
-                strokeWidth="1"
-                className="opacity-70"
-              />
-              <path
-                d="M22 50H78"
-                stroke="currentColor"
-                strokeWidth="1"
-                className="opacity-60"
-              />
-              <path
-                d="M26 36H74"
-                stroke="currentColor"
-                strokeWidth="0.75"
-                className="opacity-60"
-              />
-              <path
-                d="M26 64H74"
-                stroke="currentColor"
-                strokeWidth="0.75"
-                className="opacity-60"
-              />
-              
-              {/* Laurel Leaves (Left) */}
-              <path
-                d="M28 72C21 64 21 44 32 30"
-                stroke="currentColor"
-                strokeWidth="1.5"
-                strokeLinecap="round"
-                className="opacity-90"
-              />
-              <path d="M22 64C24 61 27 61 27 64C27 67 24 67 22 64Z" fill="currentColor" />
-              <path d="M20 52C22 49 25 49 25 52C25 55 22 55 20 52Z" fill="currentColor" />
-              <path d="M22 40C24 37 27 37 27 40C27 43 24 43 22 40Z" fill="currentColor" />
-              <path d="M28 30C30 27 33 27 33 30C33 33 30 33 28 30Z" fill="currentColor" />
-
-              {/* Laurel Leaves (Right) */}
-              <path
-                d="M72 72C79 64 79 44 68 30"
-                stroke="currentColor"
-                strokeWidth="1.5"
-                strokeLinecap="round"
-                className="opacity-90"
-              />
-              <path d="M78 64C76 61 73 61 73 64C73 67 76 67 78 64Z" fill="currentColor" />
-              <path d="M80 52C78 49 75 49 75 52C75 55 78 55 80 52Z" fill="currentColor" />
-              <path d="M78 40C76 37 73 37 73 40C73 43 76 43 78 40Z" fill="currentColor" />
-              <path d="M72 30C70 27 67 27 67 30C67 33 70 33 72 30Z" fill="currentColor" />
-            </svg>
+          {/* Logo Image */}
+          <div className="relative w-[60px] h-[60px] mr-3 transition-transform duration-500 group-hover:scale-105">
+            <Image
+              src="/logo.png"
+              alt="FormaMUN Logo"
+              width={60}
+              height={60}
+              className="rounded-full object-cover drop-shadow-[0_0_8px_rgba(226,199,153,0.3)]"
+              priority
+            />
           </div>
           <span className="font-serif text-xl tracking-[0.2em] text-[#E2C799] font-bold group-hover:text-[#F3E5AB] transition-colors duration-300">
             FORMA MUN
