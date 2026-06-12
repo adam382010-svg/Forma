@@ -24,6 +24,7 @@ export default function Navbar() {
     { name: "About", href: "#about" },
     { name: "Mission", href: "#mission" },
     { name: "Experience", href: "#experience" },
+    { name: "Executive Board", href: "#executive-board" },
     { name: "Committees", href: "#committees" },
     { name: "Applications", href: "#applications" },
     { name: "Sponsors", href: "#sponsors" },

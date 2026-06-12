@@ -5,6 +5,7 @@ import About from "@/components/About";
 import Mission from "@/components/Mission";
 import Experience from "@/components/Experience";
 import Committees from "@/components/Committees";
+import ExecutiveBoard from "@/components/ExecutiveBoard";
 import Applications from "@/components/Applications";
 import Sponsors from "@/components/Sponsors";
 import Footer from "@/components/Footer";
@@ -28,6 +29,9 @@ export default function Home() {
 
         {/* The FormaMUN Experience Section */}
         <Experience />
+
+        {/* Executive Board Section */}
+        <ExecutiveBoard />
 
         {/* Committees Section */}
         <Committees />

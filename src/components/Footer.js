@@ -44,6 +44,9 @@ export default function Footer() {
                 <a href="#experience" className="text-slate-400 hover:text-[#E2C799] transition-colors duration-300">Experience</a>
               </li>
               <li>
+                <a href="#executive-board" className="text-slate-400 hover:text-[#E2C799] transition-colors duration-300">Executive Board</a>
+              </li>
+              <li>
                 <a href="#committees" className="text-slate-400 hover:text-[#E2C799] transition-colors duration-300">Committees</a>
               </li>
               <li>
