@@ -19,7 +19,7 @@ export default function About() {
             </span>
             
             <h2 className="font-serif text-3xl md:text-5xl text-white tracking-wide mb-8">
-              About <span className="text-[#E2C799]">FormaMUN</span>
+              About <span className="text-[#E2C799]">Forma MUN</span>
             </h2>
 
             {/* Verbatim Body Copy */}
