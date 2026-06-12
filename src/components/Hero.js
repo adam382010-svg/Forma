@@ -67,7 +67,7 @@ export default function Hero() {
 
           {/* Verbatim Intro Copy */}
           <p className="font-sans text-base md:text-lg text-slate-300 leading-relaxed max-w-2xl mb-10">
-            FormaMUN is a student-led Model United Nations conference founded on the principles of structure, innovation, and professionalism. Just as architecture transforms ideas into enduring realities, diplomacy transforms dialogue into meaningful solutions. FormaMUN challenges delegates to think strategically, communicate effectively, and contribute to the construction of a more cooperative global future.
+            FormaMUN is a student-led Model United Nations conference designed around structure, integrity, and professionalism. Just as architecture transforms drawings into buildings, diplomacy transforms dialogue into powerful solutions. At FormaMUN, words are more then simple conversational tools. FormaMUN challenges delegates to think strategically, communicate effectively, and contribute to the architecture and construction of a more cooperative global future.
           </p>
 
           {/* Meta Details cards */}
