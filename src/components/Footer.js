@@ -66,13 +66,13 @@ export default function Footer() {
             <ul className="space-y-3 text-xs font-sans">
               <li>
                 <a
-                  href="https://instagram.com"
+                  href="https://instagram.com/forma_mun"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center space-x-2 text-slate-400 hover:text-[#E2C799] transition-colors duration-300"
                 >
                   <Instagram className="w-3.5 h-3.5" />
-                  <span>Coming Soon</span>
+                  <span>Forma MUN</span>
                 </a>
               </li>
               <li>
