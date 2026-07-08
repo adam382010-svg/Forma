@@ -51,7 +51,7 @@ export default function Hero() {
           <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full border border-[#E2C799]/20 bg-[#E2C799]/5 mb-6 backdrop-blur-sm">
             <span className="w-1.5 h-1.5 rounded-full bg-[#E2C799] animate-pulse"></span>
             <span className="text-xs font-sans tracking-[0.2em] uppercase text-[#E2C799]">
-              In Progress
+              Inaugural Edition
             </span>
           </div>
 

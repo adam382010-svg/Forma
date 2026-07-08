@@ -1,5 +1,4 @@
 import { Inter, Cinzel } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const inter = Inter({
@@ -39,7 +38,6 @@ export default function RootLayout({ children }) {
     >
       <body className="bg-[#0B192C] text-slate-300 antialiased font-sans min-h-full flex flex-col">
         {children}
-        <Analytics />
       </body>
     </html>
   );
