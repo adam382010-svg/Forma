@@ -90,7 +90,7 @@ export default function Hero() {
               </div>
               <div>
                 <p className="text-[10px] tracking-wider uppercase text-slate-500">Date</p>
-                <p className="text-sm font-semibold text-white tracking-wide">To Be Announced</p>
+                <p className="text-sm font-semibold text-white tracking-wide">7-9/1/2027</p>
               </div>
             </div>
           </div>
