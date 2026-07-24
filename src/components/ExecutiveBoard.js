@@ -96,7 +96,7 @@ const departments = [
     name: "Marketing", icon: Megaphone,
     members: [
       { badge: "Head",    name: "Rudina Shabana",   title: "Head of Marketing"    },
-      { badge: "Co-Head", name: "Serien Elframawy", title: "Co-Head of Marketing" },
+      { badge: "Co-Head", name: "Lujain Hijazi", title: "Co-Head of Marketing" },
     ],
   },
 ];
