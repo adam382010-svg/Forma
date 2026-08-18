@@ -39,14 +39,14 @@ export default function Awards() {
         <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#E2C799] to-transparent z-20 pointer-events-none opacity-80" />
 
         {/* Full-width Image spanning 100% of the screen left-to-right without side margins or side bezels */}
-        <div className="relative w-full flex justify-center overflow-hidden">
+        <div className="relative w-full flex justify-center">
           <Image
             src="/awards-banner.jpg"
             alt="FormaMUN 15,000 SAR Prize Fund Agreement - Best EB, Grand Chair, Best Delegates"
             width={1024}
             height={1024}
             priority
-            className="w-full h-auto object-cover object-center max-h-[90vh]"
+            className="w-full h-auto block"
             sizes="100vw"
           />
         </div>
