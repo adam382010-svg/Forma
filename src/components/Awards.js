@@ -13,10 +13,9 @@ export default function Awards() {
       {/* Decorative ambient gold lighting */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] rounded-full bg-gradient-to-r from-[#E2C799]/10 via-[#F3E5AB]/5 to-transparent blur-[140px] pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 relative z-10">
-        
-        {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-10 lg:mb-14">
+      {/* Header (contained) */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 relative z-10 mb-10 lg:mb-12">
+        <div className="text-center max-w-3xl mx-auto">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#E2C799]/10 border border-[#E2C799]/30 mb-3">
             <Sparkles className="w-3.5 h-3.5 text-[#E2C799]" />
             <span className="text-xs font-sans tracking-[0.25em] uppercase text-[#E2C799] font-semibold">
@@ -31,31 +30,34 @@ export default function Awards() {
           </p>
           <div className="w-16 h-[1px] bg-[#E2C799] mx-auto mt-4 opacity-55" />
         </div>
+      </div>
 
-        {/* Main Banner Visual Frame - Exact Match to Provided Design */}
-        <div className="relative rounded-2xl overflow-hidden border border-[#E2C799]/30 bg-[#0B192C]/90 shadow-[0_0_50px_rgba(226,199,153,0.15)] group transition-all duration-500 hover:border-[#E2C799]/60">
-          
-          {/* Subtle Corner Accents */}
-          <div className="absolute top-0 right-0 w-6 h-6 border-t-2 border-r-2 border-[#E2C799]/60 z-20 pointer-events-none" />
-          <div className="absolute bottom-0 left-0 w-6 h-6 border-b-2 border-l-2 border-[#E2C799]/60 z-20 pointer-events-none" />
-          <div className="absolute top-0 left-0 w-6 h-6 border-t-2 border-l-2 border-[#E2C799]/60 z-20 pointer-events-none" />
-          <div className="absolute bottom-0 right-0 w-6 h-6 border-b-2 border-r-2 border-[#E2C799]/60 z-20 pointer-events-none" />
+      {/* Full-bleed Photo Container: NO left/right bezels, perfectly flush to screen edges, top & bottom bezels only */}
+      <div className="relative w-full border-t border-b border-[#E2C799]/40 bg-[#0B192C] shadow-[0_0_50px_rgba(226,199,153,0.15)] z-10">
+        
+        {/* Top Gold Bezel Trim Accent */}
+        <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#E2C799] to-transparent z-20 pointer-events-none opacity-80" />
 
-          {/* Banner Image Display */}
-          <div className="relative w-full aspect-[2.35/1] min-h-[260px] sm:min-h-[360px] md:min-h-[440px] lg:min-h-[500px]">
-            <Image
-              src="/awards-banner.png"
-              alt="FormaMUN 15,000 SAR Prize Fund Agreement - Best EB, Grand Chair, Best Delegates"
-              fill
-              priority
-              className="object-contain md:object-cover object-center transform transition-transform duration-700 group-hover:scale-[1.01]"
-              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"
-            />
-          </div>
+        {/* Full-width Image spanning 100% of the screen left-to-right without side margins or side bezels */}
+        <div className="relative w-full flex justify-center overflow-hidden">
+          <Image
+            src="/awards-banner.jpg"
+            alt="FormaMUN 15,000 SAR Prize Fund Agreement - Best EB, Grand Chair, Best Delegates"
+            width={1024}
+            height={1024}
+            priority
+            className="w-full h-auto object-cover object-center max-h-[90vh]"
+            sizes="100vw"
+          />
         </div>
 
-        {/* Highlight Badges */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8">
+        {/* Bottom Gold Bezel Trim Accent */}
+        <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#E2C799] to-transparent z-20 pointer-events-none opacity-80" />
+      </div>
+
+      {/* Highlight Category Badges (contained) */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 relative z-10 mt-10 lg:mt-12">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           {/* Best EB */}
           <div className="p-5 rounded-xl bg-[#060E1A]/80 border border-[#E2C799]/20 backdrop-blur-md flex items-center gap-4 hover:border-[#E2C799]/50 transition-colors">
             <div className="p-3 rounded-full bg-[#E2C799]/10 border border-[#E2C799]/30 text-[#E2C799] shrink-0">
@@ -92,8 +94,8 @@ export default function Awards() {
             </div>
           </div>
         </div>
-
       </div>
+
     </section>
   );
 }
