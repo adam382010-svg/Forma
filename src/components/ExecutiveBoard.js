@@ -25,7 +25,6 @@ const departments = [
     name: "CCDA Department", icon: Compass,
     members: [
       { badge: "Head",    name: "Yousef Siddique", title: "Head of CCDA"     },
-      { badge: "Co-Head", name: "Ayda El Kattan",  title: "Co-Head of CCDA"  },
       { badge: "Co-Head", name: "Malek Bsat",      title: "Co-Head of CCDA"  },
     ],
   },
