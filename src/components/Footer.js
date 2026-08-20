@@ -94,7 +94,7 @@ export default function Footer() {
             DESIGNED & DEVELOPED BY
           </span>
           <p className="font-serif text-3xl sm:text-4xl md:text-5xl tracking-widest text-[#E2C799] gold-text-glow font-bold uppercase transition-transform duration-500 hover:scale-[1.02] mb-6">
-            Made By Adam Khudai
+            Made By Adam Khudair
           </p>
           
           {/* 4x Larger Contact Creator Button */}
