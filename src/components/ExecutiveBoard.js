@@ -72,7 +72,7 @@ const departments = [
     name: "Security", icon: Lock,
     members: [
       { badge: "Head",    name: "Sadeen Abdulaziz",      title: "Head of Security"    },
-      { badge: "Co-Head", name: "Abdulrahman AlBabtain", title: "Co-Head of Security" },
+      { badge: "Co-Head", name: "Ribal AlHawsawi", title: "Co-Head of Security" },
       { badge: "Co-Head", name: "Sarah Naim",             title: "Co-Head of Security" },
     ],
   },
