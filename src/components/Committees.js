@@ -3,10 +3,82 @@
 import React from "react";
 import { Layers } from "lucide-react";
 
-export default function Committees() {
-  // Array of 12 items for committees
-  const committeesArray = Array.from({ length: 12 }, (_, i) => i + 1);
+const committees = [
+  {
+    id: 1,
+    difficulty: "Advanced",
+    name: "JCC",
+    topic: "The Trial of the Rebellion",
+  },
+  {
+    id: 2,
+    difficulty: "Advanced",
+    name: "HCC",
+    topic: "Tang China After Taizong",
+  },
+  {
+    id: 3,
+    difficulty: "Advanced",
+    name: "Crisis",
+    topic: "(Confidential)",
+  },
+  {
+    id: 4,
+    difficulty: "Advanced",
+    name: "UNSC",
+    topic: "The Ogaden War",
+  },
+  {
+    id: 5,
+    difficulty: "Intermediate",
+    name: "Harry Potter",
+    topic: "(Confidential)",
+  },
+  {
+    id: 6,
+    difficulty: "Intermediate",
+    name: "IAEA",
+    topic: "Regulating the Safe Development and Use of Antimatter",
+  },
+  {
+    id: 7,
+    difficulty: "Intermediate",
+    name: "CAC",
+    topic: "The Redemption of Kanye West",
+  },
+  {
+    id: 8,
+    difficulty: "Intermediate",
+    name: "BRICS",
+    topic: "Building a BRICS Financial System Independent of the U.S. Dollar",
+  },
+  {
+    id: 9,
+    difficulty: "Intermediate",
+    name: "Royal Court of Alexandria",
+    topic: "Determining the Limits of Knowledge: Collection, Censorship, and Public Access",
+  },
+  {
+    id: 10,
+    difficulty: "Beginner",
+    name: "UNEP",
+    topic: "Stopping the Illegal Production and Trade of Ozone-Damaging Chemicals",
+  },
+  {
+    id: 11,
+    difficulty: "Beginner",
+    name: "ICAO",
+    topic: "Governing Commercial SuperSonic Passenger Travel",
+  },
+  {
+    id: 12,
+    difficulty: "Beginner",
+    name: "UNHRC",
+    topic: "Ending the Trade of Conflict Minerals That Finance Armed Groups",
+  },
+];
 
+export default function Committees() {
   return (
     <section id="committees" className="relative py-24 bg-[#0A192F] overflow-hidden border-t border-[#E2C799]/10">
       {/* Background blueprint grids */}
@@ -30,14 +102,14 @@ export default function Committees() {
 
         {/* 12 Architectural Cards Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-          {committeesArray.map((num) => (
+          {committees.map((committee) => (
             <div
-              key={num}
-              className="relative p-6 rounded-lg bg-[#060E1A]/70 border border-[#E2C799]/15 backdrop-blur-sm shadow-lg overflow-hidden group hover:border-[#E2C799]/40 hover:shadow-[0_0_20px_rgba(226,199,153,0.06)] transition-all duration-300 transform hover:scale-[1.02] flex flex-col justify-between min-h-[200px]"
+              key={committee.id}
+              className="relative p-6 rounded-lg bg-[#060E1A]/70 border border-[#E2C799]/15 backdrop-blur-sm shadow-lg overflow-hidden group hover:border-[#E2C799]/40 hover:shadow-[0_0_20px_rgba(226,199,153,0.06)] transition-all duration-300 transform hover:scale-[1.02] flex flex-col justify-between min-h-[220px]"
             >
               {/* Giant background index number in gold outline */}
               <div className="absolute -right-4 -bottom-6 font-serif text-8xl font-black text-[#E2C799]/5 select-none pointer-events-none group-hover:text-[#E2C799]/10 transition-colors duration-300">
-                {num.toString().padStart(2, "0")}
+                {committee.id.toString().padStart(2, "0")}
               </div>
 
               {/* Decorative engineering/blueprint alignment lines */}
@@ -48,20 +120,20 @@ export default function Committees() {
               <div>
                 {/* Header info */}
                 <div className="flex items-center justify-between mb-4 pb-3 border-b border-slate-800/80">
-                  <span className="font-mono text-[9px] text-[#E2C799]/70 tracking-widest uppercase">
-                    SECTOR_{num.toString().padStart(2, "0")}
+                  <span className="font-mono text-[9px] text-[#E2C799]/80 tracking-widest uppercase font-semibold">
+                    {committee.difficulty}
                   </span>
                   <Layers className="w-3.5 h-3.5 text-[#E2C799]/40 group-hover:text-[#E2C799] transition-colors duration-300" />
                 </div>
 
                 {/* Title */}
                 <h3 className="font-serif text-base font-bold text-white tracking-wide mb-2 group-hover:text-[#E2C799] transition-colors duration-300">
-                  Committee {num} (TBD)
+                  {committee.name}
                 </h3>
 
                 {/* Body copy */}
-                <p className="font-sans text-xs text-slate-400 font-medium">
-                  Topic: To Be Announced
+                <p className="font-sans text-xs text-slate-400 font-medium leading-relaxed">
+                  Topic: {committee.topic}
                 </p>
               </div>
 
