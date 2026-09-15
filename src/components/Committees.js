@@ -150,16 +150,16 @@ export default function Committees() {
                 </p>
 
                 {/* Committee Image */}
-                <div className="relative w-full h-32 mt-auto rounded overflow-hidden border border-[#E2C799]/20 group-hover:border-[#E2C799]/40 transition-colors duration-300">
+                <div className="relative w-full h-48 mt-auto rounded overflow-hidden border border-[#E2C799]/20 group-hover:border-[#E2C799]/40 transition-colors duration-300 bg-[#060E1A]/50">
                   {committee.image ? (
                     <Image
                       src={committee.image}
                       alt={`${committee.name} Topic Image`}
                       fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-110"
+                      className="object-contain p-2 transition-transform duration-500 group-hover:scale-105"
                     />
                   ) : (
-                    <div className="w-full h-full bg-[#0A192F] flex items-center justify-center">
+                    <div className="w-full h-full flex items-center justify-center">
                       <Layers className="w-8 h-8 text-[#E2C799]/20" />
                     </div>
                   )}
