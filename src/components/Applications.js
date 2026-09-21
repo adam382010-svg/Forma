@@ -40,15 +40,12 @@ export default function Applications() {
   const applicationLinks = [
     {
       title: "Volunteer Applications",
-      url: "https://docs.google.com/forms/d/e/1FAIpQLSfslzkbDMJEpS3FAuN1p2SuAuwRgfDxn1MXu3MYTePDwiEQXw/viewform?usp=publish-editor",
     },
     {
       title: "Security Applications",
-      url: "https://docs.google.com/forms/d/e/1FAIpQLScGEKipBE_y5ZaSDmvhvDAPksAsp9jb4qp2z4sJofFx7Bopkw/viewform?usp=publish-editor",
     },
     {
       title: "Press Applications",
-      url: "https://docs.google.com/forms/d/e/1FAIpQLSdwdKT5CmWHdWyUnfQPzXTVGjDJHB2P0nr-D5NoHJ25Ox0chg/viewform?usp=publish-editor",
     },
   ];
 
@@ -65,17 +62,17 @@ export default function Applications() {
             Registration
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-white tracking-wide mt-2 font-bold drop-shadow-md">
-            TEAM APPLICATIONS ARE OUT NOW!
+            APPLICATIONS COMING SOON!
           </h2>
           <p className="font-sans text-slate-300 text-sm md:text-base mt-4 max-w-2xl mx-auto leading-relaxed">
-            Apply now to join the team for FormaMUN 2026. Select your application track below before the deadline.
+            Application details and form links will be announced soon. Follow our official platforms to receive updates regarding registration and allocations.
           </p>
           <div className="w-16 h-[1px] bg-[#E2C799] mx-auto mt-4 opacity-55"></div>
         </div>
 
         <div className="max-w-4xl mx-auto flex flex-col items-center">
           
-          {/* Countdown Timer Box (Placed Above the Buttons) */}
+          {/* Countdown Timer Box */}
           <div className="w-full mb-12 p-6 sm:p-8 rounded-xl bg-[#060E1A]/80 border border-[#E2C799]/25 backdrop-blur-md shadow-[0_0_30px_rgba(226,199,153,0.05)] text-center relative overflow-hidden">
             <div className="absolute top-0 right-0 w-3 h-3 border-t border-r border-[#E2C799]/40"></div>
             <div className="absolute bottom-0 left-0 w-3 h-3 border-b border-l border-[#E2C799]/40"></div>
@@ -83,7 +80,7 @@ export default function Applications() {
             <div className="flex items-center justify-center gap-2 mb-4 text-[#E2C799]">
               <Clock className="w-4 h-4 animate-pulse" />
               <span className="font-mono text-xs uppercase tracking-[0.25em] font-semibold">
-                Applications Close: October 15 at 6:00 PM (AST)
+                Applications Open: October 15 at 6:00 PM (AST)
               </span>
             </div>
 
@@ -109,25 +106,22 @@ export default function Applications() {
             </div>
           </div>
 
-          {/* Three Rectangular Application Buttons */}
+          {/* Three Rectangular Application Cards (Coming Soon) */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full mb-12">
             {applicationLinks.map((app, idx) => (
-              <a
+              <div
                 key={idx}
-                href={app.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group relative p-6 bg-[#060E1A]/90 border border-[#E2C799]/25 hover:border-[#E2C799] shadow-lg transition-all duration-300 flex flex-col justify-between items-center text-center min-h-[170px]"
+                className="group relative p-6 bg-[#060E1A]/90 border border-[#E2C799]/25 shadow-lg flex flex-col justify-between items-center text-center min-h-[170px]"
               >
-                <h3 className="font-serif text-xl font-bold text-white group-hover:text-[#E2C799] transition-colors mb-6">
+                <h3 className="font-serif text-xl font-bold text-white mb-6">
                   {app.title}
                 </h3>
 
-                {/* Rectangular APPLY NOW button without any symbols/icons */}
-                <div className="w-full py-3 px-4 bg-[#E2C799]/10 border border-[#E2C799]/40 group-hover:bg-[#E2C799] group-hover:text-[#060E1A] text-[#E2C799] font-serif text-sm tracking-widest font-bold uppercase transition-all duration-300 text-center">
-                  APPLY NOW
+                {/* Rectangular COMING SOON button */}
+                <div className="w-full py-3 px-4 bg-[#E2C799]/5 border border-[#E2C799]/20 text-[#E2C799]/70 font-serif text-sm tracking-widest font-bold uppercase text-center opacity-75">
+                  COMING SOON
                 </div>
-              </a>
+              </div>
             ))}
           </div>
 
