@@ -16,8 +16,7 @@ const dsg = [
 ];
 
 const seniorAdvisors = [
-  { badge: "SA", name: "Joumana Mohamed", title: "Senior Advisor" },
-  { badge: "SA", name: "Joe Feghaly",     title: "Senior Advisor" },
+  { badge: "SA", name: "Joe Feghaly", title: "Senior Advisor" },
 ];
 
 const departments = [
@@ -38,8 +37,7 @@ const departments = [
   {
     name: "Ceremonies", icon: LayoutGrid,
     members: [
-      { badge: "Head",    name: "Badr Almaasarawy", title: "Head of Ceremonies"    },
-      { badge: "Co-Head", name: "Mona Mohamed",     title: "Co-Head of Ceremonies" },
+      { badge: "Head", name: "Badr Almaasarawy", title: "Head of Ceremonies" },
     ],
   },
   {
