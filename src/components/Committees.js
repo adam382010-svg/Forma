@@ -75,7 +75,7 @@ const committees = [
     id: 9,
     difficulty: "Intermediate",
     name: "Royal Court of Alexandria",
-    topic: "Determining the Limits of Knowledge: Collection, Censorship, and Public Access",
+    topic: "Determining the Limits of Knowledge: Collection, Censorship, and Public Access in the Library of Alexandria",
     chairs: ["Fares Alzamel", "Yumna Tagelsir"],
     image: "/photos/alexandira.png",
   },
