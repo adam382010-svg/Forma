@@ -1,10 +1,11 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { Mail, Instagram, Clock } from "lucide-react";
+import { Mail, Instagram, Clock, AlertCircle } from "lucide-react";
 
 export default function Applications() {
   const [timeLeft, setTimeLeft] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
+  const [isExpired, setIsExpired] = useState(false);
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -17,9 +18,11 @@ export default function Applications() {
       const difference = targetDate - now;
 
       if (difference <= 0) {
+        setIsExpired(true);
         return { days: 0, hours: 0, minutes: 0, seconds: 0 };
       }
 
+      setIsExpired(false);
       return {
         days: Math.floor(difference / (1000 * 60 * 60 * 24)),
         hours: Math.floor((difference / (1000 * 60 * 60)) % 24),
@@ -52,6 +55,8 @@ export default function Applications() {
     },
   ];
 
+  const closed = mounted && isExpired;
+
   return (
     <section id="applications" className="relative py-24 bg-[#0B192C] overflow-hidden border-t border-[#E2C799]/10">
       {/* Background blueprint elements */}
@@ -65,26 +70,39 @@ export default function Applications() {
             Registration
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-white tracking-wide mt-2 font-bold drop-shadow-md">
-            TEAM APPLICATIONS ARE OUT NOW!
+            {closed ? "TEAM APPLICATIONS ARE CLOSED" : "TEAM APPLICATIONS ARE OUT NOW!"}
           </h2>
           <p className="font-sans text-slate-300 text-sm md:text-base mt-4 max-w-2xl mx-auto leading-relaxed">
-            Apply now to join the team for FormaMUN 2026. Select your application track below before the deadline.
+            {closed
+              ? "The application deadline for FormaMUN 2026 has passed. Follow our official platforms for upcoming announcements and future opportunities."
+              : "Apply now to join the team for FormaMUN 2026. Select your application track below before the deadline."}
           </p>
           <div className="w-16 h-[1px] bg-[#E2C799] mx-auto mt-4 opacity-55"></div>
         </div>
 
         <div className="max-w-4xl mx-auto flex flex-col items-center">
           
-          {/* Countdown Timer Box (Placed Above the Buttons) */}
+          {/* Countdown Timer Box */}
           <div className="w-full mb-12 p-6 sm:p-8 rounded-xl bg-[#060E1A]/80 border border-[#E2C799]/25 backdrop-blur-md shadow-[0_0_30px_rgba(226,199,153,0.05)] text-center relative overflow-hidden">
             <div className="absolute top-0 right-0 w-3 h-3 border-t border-r border-[#E2C799]/40"></div>
             <div className="absolute bottom-0 left-0 w-3 h-3 border-b border-l border-[#E2C799]/40"></div>
 
             <div className="flex items-center justify-center gap-2 mb-4 text-[#E2C799]">
-              <Clock className="w-4 h-4 animate-pulse" />
-              <span className="font-mono text-xs uppercase tracking-[0.25em] font-semibold">
-                Applications Close: October 15 at 6:00 PM (AST)
-              </span>
+              {closed ? (
+                <>
+                  <AlertCircle className="w-4 h-4 text-red-400" />
+                  <span className="font-mono text-xs uppercase tracking-[0.25em] font-semibold text-red-400">
+                    Applications Closed: October 15 at 6:00 PM (AST)
+                  </span>
+                </>
+              ) : (
+                <>
+                  <Clock className="w-4 h-4 animate-pulse" />
+                  <span className="font-mono text-xs uppercase tracking-[0.25em] font-semibold">
+                    Applications Close: October 15 at 6:00 PM (AST)
+                  </span>
+                </>
+              )}
             </div>
 
             <div className="grid grid-cols-4 gap-3 sm:gap-6 max-w-xl mx-auto">
@@ -96,9 +114,13 @@ export default function Applications() {
               ].map((item, index) => (
                 <div
                   key={index}
-                  className="flex flex-col items-center p-3 sm:p-4 rounded-lg bg-[#0A192F]/90 border border-[#E2C799]/15 shadow-inner"
+                  className={`flex flex-col items-center p-3 sm:p-4 rounded-lg bg-[#0A192F]/90 border ${
+                    closed ? "border-slate-800 opacity-60" : "border-[#E2C799]/15"
+                  } shadow-inner`}
                 >
-                  <span className="font-serif text-2xl sm:text-4xl font-extrabold text-[#E2C799] tracking-tight">
+                  <span className={`font-serif text-2xl sm:text-4xl font-extrabold tracking-tight ${
+                    closed ? "text-slate-400" : "text-[#E2C799]"
+                  }`}>
                     {String(item.value).padStart(2, "0")}
                   </span>
                   <span className="font-mono text-[9px] sm:text-xs uppercase tracking-widest text-slate-400 mt-1">
@@ -111,24 +133,38 @@ export default function Applications() {
 
           {/* Three Rectangular Application Buttons */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full mb-12">
-            {applicationLinks.map((app, idx) => (
-              <a
-                key={idx}
-                href={app.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group relative p-6 bg-[#060E1A]/90 border border-[#E2C799]/25 hover:border-[#E2C799] shadow-lg transition-all duration-300 flex flex-col justify-between items-center text-center min-h-[170px]"
-              >
-                <h3 className="font-serif text-xl font-bold text-white group-hover:text-[#E2C799] transition-colors mb-6">
-                  {app.title}
-                </h3>
+            {applicationLinks.map((app, idx) =>
+              closed ? (
+                <div
+                  key={idx}
+                  className="group relative p-6 bg-[#060E1A]/60 border border-slate-800/80 shadow-lg flex flex-col justify-between items-center text-center min-h-[170px] opacity-60 cursor-not-allowed select-none"
+                >
+                  <h3 className="font-serif text-xl font-bold text-slate-400 mb-6">
+                    {app.title}
+                  </h3>
 
-                {/* Rectangular APPLY NOW button without any symbols/icons */}
-                <div className="w-full py-3 px-4 bg-[#E2C799]/10 border border-[#E2C799]/40 group-hover:bg-[#E2C799] group-hover:text-[#060E1A] text-[#E2C799] font-serif text-sm tracking-widest font-bold uppercase transition-all duration-300 text-center">
-                  APPLY NOW
+                  <div className="w-full py-3 px-4 bg-slate-800/40 border border-slate-700/50 text-slate-400 font-serif text-sm tracking-widest font-bold uppercase text-center">
+                    APPLICATIONS CLOSED
+                  </div>
                 </div>
-              </a>
-            ))}
+              ) : (
+                <a
+                  key={idx}
+                  href={app.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group relative p-6 bg-[#060E1A]/90 border border-[#E2C799]/25 hover:border-[#E2C799] shadow-lg transition-all duration-300 flex flex-col justify-between items-center text-center min-h-[170px]"
+                >
+                  <h3 className="font-serif text-xl font-bold text-white group-hover:text-[#E2C799] transition-colors mb-6">
+                    {app.title}
+                  </h3>
+
+                  <div className="w-full py-3 px-4 bg-[#E2C799]/10 border border-[#E2C799]/40 group-hover:bg-[#E2C799] group-hover:text-[#060E1A] text-[#E2C799] font-serif text-sm tracking-widest font-bold uppercase transition-all duration-300 text-center">
+                    APPLY NOW
+                  </div>
+                </a>
+              )
+            )}
           </div>
 
           {/* Contact & Social Links */}
