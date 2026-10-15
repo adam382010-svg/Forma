@@ -26,7 +26,7 @@ const committees = [
     difficulty: "Advanced",
     name: "Crisis",
     topic: "(confidential)",
-    chairs: ["Tamer Chahine", "Asem AlAzem"],
+    chairs: ["Tamer Chahine", "Mutasim Assidmi"],
     image: "/photos/Crisis.png",
     fitContain: true,
   },
@@ -68,7 +68,7 @@ const committees = [
     difficulty: "Intermediate",
     name: "BRICS",
     topic: "Building a BRICS Financial System Independent of the U.S. Dollar",
-    chairs: ["Judy Kam Nakch", "Taleen Baroudi"],
+    chairs: ["Judy Kam Nakch", "Saif-Eldeen Abdulaaty"],
     image: "/photos/brics.png",
   },
   {
@@ -76,7 +76,7 @@ const committees = [
     difficulty: "Intermediate",
     name: "Royal Court of Alexandria",
     topic: "Determining the Limits of Knowledge: Collection, Censorship, and Public Access in the Library of Alexandria?",
-    chairs: ["Fares Alzamel", "Yumna Tagelsir"],
+    chairs: ["Fares Alzamel", "Yumna Tagelsir", "Marriyah Natto"],
     image: "/photos/alexandira.png",
   },
   {
@@ -84,7 +84,7 @@ const committees = [
     difficulty: "Beginner",
     name: "UNEP",
     topic: "Stopping the Illegal Production and Trade of Ozone-Damaging Chemicals",
-    chairs: ["Abdulrahman Alshanqeeti", "Marriyah Natto"],
+    chairs: ["Abdulrahman Alshanqeeti", "Khaial Alfawzan"],
     image: "/photos/ozone.png",
   },
   {
