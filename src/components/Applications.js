@@ -12,8 +12,8 @@ export default function Applications() {
     setMounted(true);
 
     const calculateTimeLeft = () => {
-      // Target: November 25, 2026, 6:00 PM Riyadh Time / AST (UTC+3)
-      const targetDate = new Date("2026-11-25T18:00:00+03:00").getTime();
+      // Target: November 20, 2026, 6:00 PM Riyadh Time / AST (UTC+3)
+      const targetDate = new Date("2026-11-20T18:00:00+03:00").getTime();
       const now = new Date().getTime();
       const difference = targetDate - now;
 
@@ -84,14 +84,14 @@ export default function Applications() {
                 <>
                   <AlertCircle className="w-4 h-4 text-red-400" />
                   <span className="font-mono text-xs uppercase tracking-[0.25em] font-semibold text-red-400">
-                    Applications Closed: November 25 at 6:00 PM (AST)
+                    Applications Closed: November 20 at 6:00 PM (AST)
                   </span>
                 </>
               ) : (
                 <>
                   <Clock className="w-4 h-4 animate-pulse" />
                   <span className="font-mono text-xs uppercase tracking-[0.25em] font-semibold">
-                    Applications Close: November 25 at 6:00 PM (AST)
+                    Applications Close: November 20 at 6:00 PM (AST)
                   </span>
                 </>
               )}
