@@ -17,8 +17,8 @@ const cinzel = Cinzel({
 export const metadata = {
   metadataBase: new URL("https://formamun.org"),
   title: {
-    default: "FormaMUN 2026-2027 | Best Model United Nations in Riyadh, Saudi Arabia",
-    template: "%s | FormaMUN",
+    default: "Forma MUN",
+    template: "%s | Forma MUN",
   },
   description:
     "FormaMUN is Saudi Arabia's premier student-led Model United Nations conference in Riyadh (Jan 7-9, 2027). Where structure shapes diplomacy. Featuring 12 elite committees, a 15,000 SAR prize fund, and prestigious debate for high school & university delegates. Apply now.",
@@ -51,7 +51,7 @@ export const metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "FormaMUN 2026-2027 | Best Model United Nations in Riyadh, Saudi Arabia",
+    title: "Forma MUN",
     description:
       "Where structure shapes diplomacy. Join Saudi Arabia's premier student-led Model UN conference in Riyadh (Jan 7-9, 2027) with 12 specialized committees and a 15,000 SAR prize fund.",
     url: "https://formamun.org",
@@ -69,7 +69,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FormaMUN 2026-2027 | Premier Model United Nations in Riyadh",
+    title: "Forma MUN",
     description:
       "Where structure shapes diplomacy. 12 elite committees, 15,000 SAR prize fund, and world-class diplomatic debate in Riyadh, Saudi Arabia.",
     images: ["/logo.png"],
