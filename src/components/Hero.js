@@ -7,8 +7,6 @@ import { MapPin, Calendar, ArrowRight } from "lucide-react";
 export default function Hero() {
   return (
     <section
-      itemScope
-      itemType="https://schema.org/Event"
       aria-label="FormaMUN - Premier Model United Nations in Riyadh, Saudi Arabia, and Globally"
       className="relative min-h-screen flex items-center justify-center pt-28 pb-16 overflow-hidden bg-[#0A192F]"
     >

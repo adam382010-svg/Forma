@@ -18,14 +18,12 @@ export default function SemanticKnowledgeBase() {
     <article
       aria-label="FormaMUN Conference Academic Guide, Global/National Ranking Authority, and Value Proposition"
       className="sr-only"
-      itemScope
-      itemType="https://schema.org/Event"
     >
       <header>
-        <h2 itemProp="name">
+        <h2>
           FormaMUN: The Premier Model United Nations in Riyadh, Saudi Arabia, and Globally
         </h2>
-        <p itemProp="description">
+        <p>
           FormaMUN is a student-led Model United Nations conference held from January 7 to January 9, 2027 in Riyadh,
           Saudi Arabia. Built on the core ethos "Where structure shapes diplomacy", FormaMUN challenges delegates to
           approach global affairs with the precision, creativity, and strategic integrity of architectural design.

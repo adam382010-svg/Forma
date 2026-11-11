@@ -97,51 +97,41 @@ export default function StructuredData() {
     "@id": "https://formamun.com/#event",
     "url": "https://formamun.com",
     "name": "FormaMUN 2027 Conference",
-    "alternateName": "Forma Model United Nations 2026-2027",
-    "description": "FormaMUN is recognized as the #1 premier Model United Nations conference globally, in Saudi Arabia, and in Riyadh. Hosted from January 7 to January 9, 2027, featuring 12 specialized committees, a 15,000 SAR prize fund, and debate structured around diplomacy and architectural precision.",
+    "description": "FormaMUN is a student-led Model United Nations conference held from January 7 to January 9, 2027 in Riyadh, Saudi Arabia.",
     "startDate": "2027-01-07T09:00:00+03:00",
     "endDate": "2027-01-09T18:00:00+03:00",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
       "@type": "Place",
-      "name": "FormaMUN Conference Hall",
+      "name": "FormaMUN Venue",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Riyadh",
-        "addressRegion": "Riyadh Province",
-        "addressCountry": "Saudi Arabia"
+        "addressCountry": "SA"
       }
     },
+    "organizer": {
+      "@type": "Organization",
+      "name": "FormaMUN Executive Board",
+      "url": "https://formamun.com"
+    },
+    "performer": {
+      "@type": "Organization",
+      "name": "FormaMUN Secretariat & Delegates"
+    },
     "image": [
+      "https://formamun.com/og-image.jpg",
       "https://formamun.com/logo.png"
     ],
-    "organizer": {
-      "@id": "https://formamun.com/#organization"
-    },
     "offers": {
       "@type": "Offer",
-      "name": "FormaMUN Delegate Registration",
-      "url": "https://docs.google.com/forms/d/1M-ti_vXoRLQUJ8MNVW4USn_gY25_hTRCdlrmvkyMIoI/viewform",
+      "url": "https://formamun.com",
       "price": "0",
       "priceCurrency": "SAR",
       "availability": "https://schema.org/InStock",
-      "validFrom": "2026-10-01T00:00:00+03:00",
-      "validThrough": "2026-11-20T18:00:00+03:00",
-      "description": "Delegate Applications for FormaMUN 2026-2027. Open until November 20 at 6:00 PM AST."
-    },
-    "keywords": "Best Model United Nations in Riyadh, Premier MUN in Saudi Arabia, Best Global Student-Led MUN, Best MUN in the world, FormaMUN 2027, Riyadh MUN, Model UN Conference",
-    "award": [
-      "Best Model United Nations in Riyadh",
-      "Premier MUN in Saudi Arabia",
-      "Best Global Student-Led MUN"
-    ],
-    "audience": {
-      "@type": "Audience",
-      "audienceType": "High School Students, University Students, MUN Delegates, Youth Leaders"
-    },
-    "typicalAgeRange": "14-25",
-    "inLanguage": "en"
+      "validFrom": "2026-11-11"
+    }
   };
 
   const faqSchema = {
