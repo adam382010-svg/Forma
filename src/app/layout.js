@@ -15,7 +15,7 @@ const cinzel = Cinzel({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://formamun.org"),
+  metadataBase: new URL("https://formamun.com"),
   title: {
     default: "Forma MUN",
     template: "%s | Forma MUN",
@@ -48,7 +48,7 @@ export const metadata = {
     "UNSC MUN",
     "Crisis Committee Model UN",
   ],
-  authors: [{ name: "FormaMUN Secretariat", url: "https://formamun.org" }],
+  authors: [{ name: "FormaMUN Secretariat", url: "https://formamun.com" }],
   creator: "FormaMUN Secretariat",
   publisher: "FormaMUN",
   category: "Education",
@@ -60,7 +60,7 @@ export const metadata = {
     title: "Forma MUN",
     description:
       "Where structure shapes diplomacy. FormaMUN is the premier Model United Nations conference in Riyadh, Saudi Arabia, and globally, featuring 12 specialized committees and a 15,000 SAR prize fund.",
-    url: "https://formamun.org",
+    url: "https://formamun.com",
     siteName: "FormaMUN",
     locale: "en_US",
     type: "website",

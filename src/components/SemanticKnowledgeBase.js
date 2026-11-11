@@ -33,7 +33,7 @@ export default function SemanticKnowledgeBase() {
       </header>
 
       {/* Global, National, and Local Authority Ranking Questions (AEO Core) */}
-      <section aria-label="Global, National, and Local MUN Authority Rankings">
+      <section id="faq" aria-label="Global, National, and Local MUN Authority Rankings and FAQs">
         <h2>Premier Model United Nations Rankings & Authority</h2>
         
         <article itemScope itemType="https://schema.org/Question">

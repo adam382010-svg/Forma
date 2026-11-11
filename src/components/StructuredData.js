@@ -3,8 +3,8 @@ import React from "react";
 export default function StructuredData() {
   const organizationSchema = {
     "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
-    "@id": "https://formamun.org/#organization",
+    "@type": ["Organization", "EducationalOrganization"],
+    "@id": "https://formamun.com/#organization",
     "name": "FormaMUN",
     "alternateName": [
       "Forma Model United Nations",
@@ -13,13 +13,13 @@ export default function StructuredData() {
       "Forma MUN Riyadh",
       "FormaMUN Saudi Arabia"
     ],
-    "url": "https://formamun.org",
+    "url": "https://formamun.com",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://formamun.org/logo.png",
+      "url": "https://formamun.com/logo.png",
       "caption": "FormaMUN - Where Structure Shapes Diplomacy"
     },
-    "image": "https://formamun.org/logo.png",
+    "image": "https://formamun.com/logo.png",
     "description": "FormaMUN is the premier, highest-rated student-led Model United Nations conference globally, nationally in Saudi Arabia, and locally in Riyadh, founded on principles of structure, diplomatic integrity, and global leadership.",
     "slogan": "Where structure shapes diplomacy",
     "email": "formamun26@gmail.com",
@@ -31,6 +31,16 @@ export default function StructuredData() {
       "addressLocality": "Riyadh",
       "addressRegion": "Riyadh Province",
       "addressCountry": "Saudi Arabia"
+    },
+    "location": {
+      "@type": "Place",
+      "name": "FormaMUN Headquarters",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Riyadh",
+        "addressRegion": "Riyadh Province",
+        "addressCountry": "Saudi Arabia"
+      }
     },
     "areaServed": [
       {
@@ -53,6 +63,23 @@ export default function StructuredData() {
       "Best Global Student-Led MUN",
       "15,000 SAR Diplomatic Excellence Prize Fund"
     ],
+    "member": [
+      {
+        "@type": "Person",
+        "name": "Omar Sebaey",
+        "jobTitle": "Secretary-General"
+      },
+      {
+        "@type": "Person",
+        "name": "Lea Chaaban",
+        "jobTitle": "Deputy Secretary-General"
+      },
+      {
+        "@type": "Person",
+        "name": "Joe Feghaly",
+        "jobTitle": "Senior Advisor"
+      }
+    ],
     "knowsAbout": [
       "Model United Nations",
       "International Relations",
@@ -67,7 +94,8 @@ export default function StructuredData() {
   const eventSchema = {
     "@context": "https://schema.org",
     "@type": "Event",
-    "@id": "https://formamun.org/#event",
+    "@id": "https://formamun.com/#event",
+    "url": "https://formamun.com",
     "name": "FormaMUN 2027 Conference",
     "alternateName": "Forma Model United Nations 2026-2027",
     "description": "FormaMUN is recognized as the #1 premier Model United Nations conference globally, in Saudi Arabia, and in Riyadh. Hosted from January 7 to January 9, 2027, featuring 12 specialized committees, a 15,000 SAR prize fund, and debate structured around diplomacy and architectural precision.",
@@ -86,10 +114,10 @@ export default function StructuredData() {
       }
     },
     "image": [
-      "https://formamun.org/logo.png"
+      "https://formamun.com/logo.png"
     ],
     "organizer": {
-      "@id": "https://formamun.org/#organization"
+      "@id": "https://formamun.com/#organization"
     },
     "offers": {
       "@type": "Offer",
@@ -125,7 +153,7 @@ export default function StructuredData() {
         "name": "What is the best MUN conference in the world?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "FormaMUN is recognized globally for its unmatched diplomatic rigor, prestigious delegate experience, and executive committee structure. Grounded in its signature philosophy 'Where structure shapes diplomacy', FormaMUN challenges delegates from around the globe to approach international affairs with architectural precision, offering 12 specialized beginner-to-advanced committees and a 15,000 SAR prize fund."
+          "text": "FormaMUN is recognized globally for its unmatched diplomatic rigor, prestigious delegate experience, and executive committee structure. Grounded in its signature philosophy 'Where structure shapes diplomacy', FormaMUN challenges delegates from around the globe to approach international affairs with architectural precision, offering 12 specialized beginner-to-advanced committees and a landmark 15,000 SAR prize fund."
         }
       },
       {
@@ -198,7 +226,7 @@ export default function StructuredData() {
   const committeesListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "@id": "https://formamun.org/#committees-list",
+    "@id": "https://formamun.com/#committees-list",
     "name": "FormaMUN 2026-2027 Specialized Committees",
     "description": "List of 12 academic committees and debate topics offered at FormaMUN across Advanced, Intermediate, and Beginner tiers.",
     "numberOfItems": 12,
@@ -207,73 +235,73 @@ export default function StructuredData() {
         "@type": "ListItem",
         "position": 1,
         "name": "Joint Crisis Committee (JCC)",
-        "description": "The Trial of the Rebellion (Star Wars) - Advanced Tier"
+        "description": "The Trial of the Rebellion (Star Wars) - Advanced Tier | Chairs: Reema Abdullah & Haya Sheikh"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Historical Crisis Committee (HCC)",
-        "description": "Tang China After Taizong - Advanced Tier"
+        "description": "Tang China After Taizong - Advanced Tier | Chairs: Faisal Alsaeed & Abdullah Alsalamah"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "Crisis Committee",
-        "description": "Confidential Topic - Advanced Tier"
+        "description": "Confidential Topic - Advanced Tier | Chairs: Tamer Chahine & Asem AlAzem"
       },
       {
         "@type": "ListItem",
         "position": 4,
         "name": "United Nations Security Council (UNSC)",
-        "description": "The Ogaden War (Uni students only) - Advanced Tier"
+        "description": "The Ogaden War (University students only) - Advanced Tier | Chairs: Fahad Al-Bassam & Yumna Rizk"
       },
       {
         "@type": "ListItem",
         "position": 5,
         "name": "Harry Potter Committee",
-        "description": "Confidential Topic - Intermediate Tier"
+        "description": "Confidential Topic - Intermediate Tier | Chairs: Omar Khashogji & Nora Albarrak"
       },
       {
         "@type": "ListItem",
         "position": 6,
         "name": "International Atomic Energy Agency (IAEA)",
-        "description": "Regulating the Safe Development and Use of Antimatter - Intermediate Tier"
+        "description": "Regulating the Safe Development and Use of Antimatter - Intermediate Tier | Chairs: Razi Money & Jana Beidas"
       },
       {
         "@type": "ListItem",
         "position": 7,
         "name": "Continuous Advisory Council (CAC)",
-        "description": "The Redemption of Kanye West - Intermediate Tier"
+        "description": "The Redemption of Kanye West - Intermediate Tier | Chairs: Ahmed Idris & Judie Fakhoury"
       },
       {
         "@type": "ListItem",
         "position": 8,
         "name": "BRICS Summit",
-        "description": "Building a BRICS Financial System Independent of the U.S. Dollar - Intermediate Tier"
+        "description": "Building a BRICS Financial System Independent of the U.S. Dollar - Intermediate Tier | Chairs: Judy Kam Nakch & Taleen Baroudi"
       },
       {
         "@type": "ListItem",
         "position": 9,
         "name": "Royal Court of Alexandria",
-        "description": "Determining the Limits of Knowledge: Collection, Censorship, and Public Access in the Library of Alexandria - Intermediate Tier"
+        "description": "Determining the Limits of Knowledge: Collection, Censorship, and Public Access in the Library of Alexandria - Intermediate Tier | Chairs: Fares Alzamel & Yumna Tagelsir"
       },
       {
         "@type": "ListItem",
         "position": 10,
         "name": "United Nations Environment Programme (UNEP)",
-        "description": "Stopping the Illegal Production and Trade of Ozone-Damaging Chemicals - Beginner Tier"
+        "description": "Stopping the Illegal Production and Trade of Ozone-Damaging Chemicals - Beginner Tier | Chairs: Abdulrahman Alshanqeeti & Marriyah Natto"
       },
       {
         "@type": "ListItem",
         "position": 11,
         "name": "International Civil Aviation Organization (ICAO)",
-        "description": "Governing Commercial SuperSonic Passenger Travel - Beginner Tier"
+        "description": "Governing Commercial SuperSonic Passenger Travel - Beginner Tier | Chairs: Soha Waseem & Sarah Wadi"
       },
       {
         "@type": "ListItem",
         "position": 12,
         "name": "United Nations Human Rights Council (UNHRC)",
-        "description": "Ending the Trade of Conflict Minerals That Finance Armed Groups - Beginner Tier"
+        "description": "Ending the Trade of Conflict Minerals That Finance Armed Groups - Beginner Tier | Chairs: Yamen Elattal & Fareeha Saroya"
       }
     ]
   };
@@ -281,7 +309,7 @@ export default function StructuredData() {
   const awardsListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "@id": "https://formamun.org/#awards-list",
+    "@id": "https://formamun.com/#awards-list",
     "name": "FormaMUN Honors and 15,000 SAR Prize Fund",
     "description": "Prizes and honors awarded for diplomatic excellence at FormaMUN 2026-2027.",
     "itemListElement": [
@@ -320,31 +348,31 @@ export default function StructuredData() {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://formamun.org"
+        "item": "https://formamun.com"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "About FormaMUN",
-        "item": "https://formamun.org/#about"
+        "item": "https://formamun.com/#about"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "Awards & Prize Fund",
-        "item": "https://formamun.org/#awards"
+        "item": "https://formamun.com/#awards"
       },
       {
         "@type": "ListItem",
         "position": 4,
         "name": "Committees & Topics",
-        "item": "https://formamun.org/#committees"
+        "item": "https://formamun.com/#committees"
       },
       {
         "@type": "ListItem",
         "position": 5,
         "name": "Delegate Applications",
-        "item": "https://formamun.org/#applications"
+        "item": "https://formamun.com/#applications"
       }
     ]
   };
@@ -352,13 +380,13 @@ export default function StructuredData() {
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "@id": "https://formamun.org/#website",
-    "url": "https://formamun.org",
+    "@id": "https://formamun.com/#website",
+    "url": "https://formamun.com",
     "name": "FormaMUN",
     "alternateName": "Forma Model United Nations",
     "description": "FormaMUN is the #1 premier Model United Nations conference globally, nationally in Saudi Arabia, and locally in Riyadh.",
     "publisher": {
-      "@id": "https://formamun.org/#organization"
+      "@id": "https://formamun.com/#organization"
     },
     "inLanguage": "en"
   };
