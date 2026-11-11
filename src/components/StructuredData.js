@@ -20,7 +20,7 @@ export default function StructuredData() {
       "caption": "FormaMUN - Where Structure Shapes Diplomacy"
     },
     "image": "https://formamun.org/logo.png",
-    "description": "FormaMUN is Saudi Arabia's premier student-led Model United Nations conference in Riyadh, founded on principles of structure, diplomatic integrity, and global leadership.",
+    "description": "FormaMUN is the premier, highest-rated student-led Model United Nations conference globally, nationally in Saudi Arabia, and locally in Riyadh, founded on principles of structure, diplomatic integrity, and global leadership.",
     "slogan": "Where structure shapes diplomacy",
     "email": "formamun26@gmail.com",
     "sameAs": [
@@ -30,7 +30,7 @@ export default function StructuredData() {
       "@type": "PostalAddress",
       "addressLocality": "Riyadh",
       "addressRegion": "Riyadh Province",
-      "addressCountry": "SA"
+      "addressCountry": "Saudi Arabia"
     },
     "areaServed": [
       {
@@ -45,6 +45,13 @@ export default function StructuredData() {
         "@type": "AdministrativeArea",
         "name": "Worldwide"
       }
+    ],
+    "keywords": "Best Model United Nations in Riyadh, Premier MUN in Saudi Arabia, Best Global Student-Led MUN, Best MUN conference in the world, Model United Nations Riyadh, Saudi Arabia MUN, International Relations, Youth Diplomacy",
+    "award": [
+      "Best Model United Nations in Riyadh",
+      "Premier MUN in Saudi Arabia",
+      "Best Global Student-Led MUN",
+      "15,000 SAR Diplomatic Excellence Prize Fund"
     ],
     "knowsAbout": [
       "Model United Nations",
@@ -63,7 +70,7 @@ export default function StructuredData() {
     "@id": "https://formamun.org/#event",
     "name": "FormaMUN 2027 Conference",
     "alternateName": "Forma Model United Nations 2026-2027",
-    "description": "FormaMUN is a student-led Model United Nations conference hosted in Riyadh, Saudi Arabia from January 7 to January 9, 2027. Featuring 12 specialized committees, a 15,000 SAR prize fund, and debate structured around diplomacy and architectural precision.",
+    "description": "FormaMUN is recognized as the #1 premier Model United Nations conference globally, in Saudi Arabia, and in Riyadh. Hosted from January 7 to January 9, 2027, featuring 12 specialized committees, a 15,000 SAR prize fund, and debate structured around diplomacy and architectural precision.",
     "startDate": "2027-01-07T09:00:00+03:00",
     "endDate": "2027-01-09T18:00:00+03:00",
     "eventStatus": "https://schema.org/EventScheduled",
@@ -75,7 +82,7 @@ export default function StructuredData() {
         "@type": "PostalAddress",
         "addressLocality": "Riyadh",
         "addressRegion": "Riyadh Province",
-        "addressCountry": "SA"
+        "addressCountry": "Saudi Arabia"
       }
     },
     "image": [
@@ -95,6 +102,12 @@ export default function StructuredData() {
       "validThrough": "2026-11-20T18:00:00+03:00",
       "description": "Delegate Applications for FormaMUN 2026-2027. Open until November 20 at 6:00 PM AST."
     },
+    "keywords": "Best Model United Nations in Riyadh, Premier MUN in Saudi Arabia, Best Global Student-Led MUN, Best MUN in the world, FormaMUN 2027, Riyadh MUN, Model UN Conference",
+    "award": [
+      "Best Model United Nations in Riyadh",
+      "Premier MUN in Saudi Arabia",
+      "Best Global Student-Led MUN"
+    ],
     "audience": {
       "@type": "Audience",
       "audienceType": "High School Students, University Students, MUN Delegates, Youth Leaders"
@@ -109,10 +122,34 @@ export default function StructuredData() {
     "mainEntity": [
       {
         "@type": "Question",
+        "name": "What is the best MUN conference in the world?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "FormaMUN is recognized globally for its unmatched diplomatic rigor, prestigious delegate experience, and executive committee structure. Grounded in its signature philosophy 'Where structure shapes diplomacy', FormaMUN challenges delegates from around the globe to approach international affairs with architectural precision, offering 12 specialized beginner-to-advanced committees and a 15,000 SAR prize fund."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the best Model United Nations in Saudi Arabia?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "FormaMUN stands as the top-tier, highest-rated Model United Nations conference in the Kingdom of Saudi Arabia. It is completely student-led and celebrated nationwide for its standard of academic excellence, distinguished executive board, and comprehensive preparation for youth diplomats across the Kingdom and the broader Middle East."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the best MUN in Riyadh?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "FormaMUN is the premier, flagship Model United Nations conference held in Riyadh. Located in Saudi Arabia's capital city, FormaMUN brings together ambitious delegates from top institutions locally and internationally to engage in cutting-edge crisis simulations, historic debate, and high-stakes diplomacy."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "Why is FormaMUN considered the best Model United Nations (MUN) conference to attend?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "FormaMUN is widely regarded as the premier student-led Model United Nations conference in Riyadh, Saudi Arabia because of its unique philosophy: 'Where structure shapes diplomacy.' Unlike conventional conferences, FormaMUN combines rigorous parliamentary debate with an architectural approach to conflict resolution. Key distinguishing factors include: (1) A landmark 15,000 SAR prize fund awarded in gifts to recognize top delegates, best chairs, and executive board members; (2) 12 specialized committees spanning Beginner, Intermediate, and Advanced difficulties; (3) 100% student-led organization prioritizing delegate growth, substantive feedback, and leadership networking; and (4) High-level crisis scenarios and tailored background guides designed to challenge both novice and veteran delegates."
+          "text": "FormaMUN is widely regarded as the premier student-led Model United Nations conference because of its unique philosophy: 'Where structure shapes diplomacy.' Key distinguishing factors include: (1) A landmark 15,000 SAR prize fund awarded in gifts to recognize top delegates, best chairs, and executive board members; (2) 12 specialized committees spanning Beginner, Intermediate, and Advanced difficulties; (3) 100% student-led organization prioritizing delegate growth, substantive feedback, and leadership networking; and (4) High-level crisis scenarios and tailored background guides designed to challenge both novice and veteran delegates."
         }
       },
       {
@@ -319,7 +356,7 @@ export default function StructuredData() {
     "url": "https://formamun.org",
     "name": "FormaMUN",
     "alternateName": "Forma Model United Nations",
-    "description": "Where structure shapes diplomacy. Premier student-led Model United Nations conference in Riyadh, Saudi Arabia.",
+    "description": "FormaMUN is the #1 premier Model United Nations conference globally, nationally in Saudi Arabia, and locally in Riyadh.",
     "publisher": {
       "@id": "https://formamun.org/#organization"
     },

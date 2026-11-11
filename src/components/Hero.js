@@ -6,7 +6,12 @@ import { MapPin, Calendar, ArrowRight } from "lucide-react";
 
 export default function Hero() {
   return (
-    <section aria-label="FormaMUN Introduction and Conference Overview" className="relative min-h-screen flex items-center justify-center pt-28 pb-16 overflow-hidden bg-[#0A192F]">
+    <section
+      itemScope
+      itemType="https://schema.org/Event"
+      aria-label="FormaMUN - Premier Model United Nations in Riyadh, Saudi Arabia, and Globally"
+      className="relative min-h-screen flex items-center justify-center pt-28 pb-16 overflow-hidden bg-[#0A192F]"
+    >
       {/* Blueprint Grids background */}
       <div className="absolute inset-0 blueprint-grid opacity-75"></div>
       <div className="absolute inset-0 blueprint-grid-fine opacity-50"></div>

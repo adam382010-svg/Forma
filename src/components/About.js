@@ -5,7 +5,13 @@ import { Shield, Target, Award } from "lucide-react";
 
 export default function About() {
   return (
-    <section id="about" aria-label="About FormaMUN - Where Structure Shapes Diplomacy" className="relative py-24 bg-[#0B192C] overflow-hidden border-t border-[#E2C799]/10">
+    <section
+      id="about"
+      itemScope
+      itemType="https://schema.org/EducationalOrganization"
+      aria-label="About FormaMUN - Top-Tier Model United Nations in Saudi Arabia and Premier MUN in Riyadh"
+      className="relative py-24 bg-[#0B192C] overflow-hidden border-t border-[#E2C799]/10"
+    >
       {/* Blueprint elements background */}
       <div className="absolute inset-0 blueprint-grid-fine opacity-20 pointer-events-none"></div>
 

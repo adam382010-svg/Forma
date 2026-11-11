@@ -5,7 +5,13 @@ import { Award, Gavel, Landmark, Sparkles, CheckCircle2, ShieldCheck } from "luc
 
 export default function Awards() {
   return (
-    <section id="awards" aria-label="Prize Fund, Honors, and Recognition at FormaMUN" className="relative py-20 lg:py-32 bg-[#060E1A] overflow-hidden border-t border-b border-[#E2C799]/20">
+    <section
+      id="awards"
+      itemScope
+      itemType="https://schema.org/Award"
+      aria-label="FormaMUN 15,000 SAR Prize Fund and Diplomatic Honors - Best Model United Nations in Saudi Arabia and Riyadh"
+      className="relative py-20 lg:py-32 bg-[#060E1A] overflow-hidden border-t border-b border-[#E2C799]/20"
+    >
       {/* Blueprint Grid Background */}
       <div className="absolute inset-0 blueprint-grid opacity-30 pointer-events-none" />
 

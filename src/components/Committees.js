@@ -113,7 +113,11 @@ export default function Committees() {
   };
 
   return (
-    <section id="committees" className="relative py-24 bg-[#0A192F] overflow-hidden border-t border-[#E2C799]/10">
+    <section
+      id="committees"
+      aria-label="FormaMUN 12 Specialized Committees - Flagship Model United Nations in Riyadh and Saudi Arabia"
+      className="relative py-24 bg-[#0A192F] overflow-hidden border-t border-[#E2C799]/10"
+    >
       {/* Background blueprint grids */}
       <div className="absolute inset-0 blueprint-grid opacity-30 pointer-events-none"></div>
 

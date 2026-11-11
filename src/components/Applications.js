@@ -50,7 +50,7 @@ export default function Applications() {
   const closed = mounted && isExpired;
 
   return (
-    <section id="applications" aria-label="FormaMUN Delegate Applications and Registration Portal" className="relative py-24 bg-[#0B192C] overflow-hidden border-t border-[#E2C799]/10">
+    <section id="applications" aria-label="FormaMUN Delegate Applications and Registration Portal - Best Model United Nations in Riyadh and Saudi Arabia" className="relative py-24 bg-[#0B192C] overflow-hidden border-t border-[#E2C799]/10">
       {/* Background blueprint elements */}
       <div className="absolute inset-0 blueprint-grid-fine opacity-20 pointer-events-none"></div>
 

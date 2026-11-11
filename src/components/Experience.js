@@ -5,7 +5,7 @@ import { Award, Users, Lightbulb } from "lucide-react";
 
 export default function Experience() {
   return (
-    <section id="experience" aria-label="The FormaMUN Delegate Experience and Core Values" className="relative py-24 bg-[#0B192C] overflow-hidden border-t border-[#E2C799]/10">
+    <section id="experience" aria-label="The FormaMUN Delegate Experience - Best Global Student-Led Model United Nations" className="relative py-24 bg-[#0B192C] overflow-hidden border-t border-[#E2C799]/10">
       {/* Background blueprint aesthetics */}
       <div className="absolute inset-0 blueprint-grid-fine opacity-20 pointer-events-none"></div>
 
