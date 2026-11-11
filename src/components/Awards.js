@@ -5,7 +5,7 @@ import { Award, Gavel, Landmark, Sparkles, CheckCircle2, ShieldCheck } from "luc
 
 export default function Awards() {
   return (
-    <section id="awards" className="relative py-20 lg:py-32 bg-[#060E1A] overflow-hidden border-t border-b border-[#E2C799]/20">
+    <section id="awards" aria-label="Prize Fund, Honors, and Recognition at FormaMUN" className="relative py-20 lg:py-32 bg-[#060E1A] overflow-hidden border-t border-b border-[#E2C799]/20">
       {/* Blueprint Grid Background */}
       <div className="absolute inset-0 blueprint-grid opacity-30 pointer-events-none" />
 
@@ -37,7 +37,7 @@ export default function Awards() {
           
           {/* LEFT: Diplomatic Prize Agreement Document (Paper/Parchment Charter Design) */}
           <div className="lg:col-span-5 flex justify-center">
-            <div className="relative w-full max-w-md bg-[#FBF8EF] text-[#1A1A1A] p-7 sm:p-9 rounded-md shadow-[0_20px_60px_rgba(0,0,0,0.65),0_0_30px_rgba(226,199,153,0.15)] border border-[#D8CBB5] transform transition-transform duration-500 lg:-rotate-1 hover:rotate-0 select-none">
+            <article aria-label="Diplomatic Prize Agreement Contract" className="relative w-full max-w-md bg-[#FBF8EF] text-[#1A1A1A] p-7 sm:p-9 rounded-md shadow-[0_20px_60px_rgba(0,0,0,0.65),0_0_30px_rgba(226,199,153,0.15)] border border-[#D8CBB5] transform transition-transform duration-500 lg:-rotate-1 hover:rotate-0 select-none">
               
               {/* Paper Clip Accent */}
               <div className="absolute -top-3 left-10 w-4 h-9 rounded-full border-2 border-slate-400/80 bg-transparent shadow-sm pointer-events-none" />
@@ -108,7 +108,7 @@ export default function Awards() {
 
               </div>
 
-            </div>
+            </article>
           </div>
 
           {/* RIGHT: Grand 15,000 SAR Display & Three Gold Category Badges */}

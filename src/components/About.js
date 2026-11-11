@@ -5,7 +5,7 @@ import { Shield, Target, Award } from "lucide-react";
 
 export default function About() {
   return (
-    <section id="about" className="relative py-24 bg-[#0B192C] overflow-hidden border-t border-[#E2C799]/10">
+    <section id="about" aria-label="About FormaMUN - Where Structure Shapes Diplomacy" className="relative py-24 bg-[#0B192C] overflow-hidden border-t border-[#E2C799]/10">
       {/* Blueprint elements background */}
       <div className="absolute inset-0 blueprint-grid-fine opacity-20 pointer-events-none"></div>
 
@@ -69,6 +69,8 @@ export default function About() {
               {/* Detailed Architectural building drawing */}
               <div className="w-full h-full flex items-center justify-center pt-6 opacity-80 group-hover:opacity-100 transition-opacity duration-500">
                 <svg
+                  role="img"
+                  aria-label="Architectural blueprint elevation drawing representing the structured foundations of FormaMUN diplomacy"
                   className="w-full h-full text-[#E2C799]/60 group-hover:text-[#E2C799] transition-colors duration-500"
                   viewBox="0 0 400 400"
                   fill="none"

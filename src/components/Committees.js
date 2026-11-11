@@ -136,8 +136,10 @@ export default function Committees() {
         {/* 12 Architectural Cards Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 items-stretch">
           {committees.map((committee) => (
-            <div
+            <article
               key={committee.id}
+              itemScope
+              itemType="https://schema.org/EducationalOccupationalProgram"
               className="relative p-6 rounded-lg bg-[#060E1A]/70 border border-[#E2C799]/15 backdrop-blur-sm shadow-lg overflow-hidden group hover:border-[#E2C799]/40 hover:shadow-[0_0_20px_rgba(226,199,153,0.06)] transition-all duration-300 transform hover:scale-[1.02] flex flex-col justify-between"
             >
               {/* Decorative engineering/blueprint alignment lines */}
@@ -155,12 +157,12 @@ export default function Committees() {
                 </div>
 
                 {/* Title */}
-                <h3 className="font-serif text-3xl font-bold text-white tracking-wide mb-3 group-hover:text-[#E2C799] transition-colors duration-300 leading-tight">
+                <h3 itemProp="name" className="font-serif text-3xl font-bold text-white tracking-wide mb-3 group-hover:text-[#E2C799] transition-colors duration-300 leading-tight">
                   {committee.name}
                 </h3>
 
                 {/* Body copy */}
-                <p className="font-sans text-xs text-slate-400 font-medium leading-relaxed mb-4">
+                <p itemProp="description" className="font-sans text-xs text-slate-400 font-medium leading-relaxed mb-4">
                   Topic: {committee.topic}
                 </p>
 
@@ -170,7 +172,7 @@ export default function Committees() {
                     <div className="relative w-full h-48 rounded overflow-hidden border border-[#E2C799]/20 group-hover:border-[#E2C799]/40 transition-colors duration-300 bg-[#060E1A]/50">
                       <Image
                         src={committee.image}
-                        alt={`${committee.name} Topic Image`}
+                        alt={`FormaMUN ${committee.name} (${committee.difficulty}) Committee - ${committee.topic}`}
                         fill
                         className="object-contain p-2 transition-transform duration-500 group-hover:scale-105"
                       />
@@ -179,7 +181,7 @@ export default function Committees() {
                     <div className="w-full rounded overflow-hidden border border-[#E2C799]/20 group-hover:border-[#E2C799]/40 transition-colors duration-300 bg-[#060E1A]">
                       <img
                         src={committee.image}
-                        alt={`${committee.name} Topic Image`}
+                        alt={`FormaMUN ${committee.name} (${committee.difficulty}) Committee - ${committee.topic}`}
                         className="w-full h-auto block transition-transform duration-500 group-hover:scale-105"
                       />
                     </div>
@@ -211,7 +213,7 @@ export default function Committees() {
                   })}
                 </div>
               </div>
-            </div>
+            </article>
           ))}
         </div>
 

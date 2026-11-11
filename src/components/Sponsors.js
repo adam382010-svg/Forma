@@ -7,7 +7,7 @@ export default function Sponsors() {
   const sponsorsArray = Array.from({ length: 6 }, (_, i) => i + 1);
 
   return (
-    <section id="sponsors" className="relative py-24 bg-[#0A192F] overflow-hidden border-t border-[#E2C799]/10">
+    <section id="sponsors" aria-label="FormaMUN Sponsors, Institutional Partners, and Collaborations" className="relative py-24 bg-[#0A192F] overflow-hidden border-t border-[#E2C799]/10">
       {/* Background blueprint grid */}
       <div className="absolute inset-0 blueprint-grid opacity-30 pointer-events-none"></div>
 

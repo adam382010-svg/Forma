@@ -6,7 +6,7 @@ import { MapPin, Calendar, ArrowRight } from "lucide-react";
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center pt-28 pb-16 overflow-hidden bg-[#0A192F]">
+    <section aria-label="FormaMUN Introduction and Conference Overview" className="relative min-h-screen flex items-center justify-center pt-28 pb-16 overflow-hidden bg-[#0A192F]">
       {/* Blueprint Grids background */}
       <div className="absolute inset-0 blueprint-grid opacity-75"></div>
       <div className="absolute inset-0 blueprint-grid-fine opacity-50"></div>
@@ -125,7 +125,7 @@ export default function Hero() {
             <div className="relative w-44 h-44 sm:w-56 sm:h-56 transition-transform duration-700 hover:scale-105">
               <Image
                 src="/logo.png"
-                alt="FormaMUN Official Laurel Logo"
+                alt="FormaMUN Official Laurel Logo Emblem - Where Structure Shapes Diplomacy"
                 fill
                 sizes="(max-width: 640px) 176px, 224px"
                 className="rounded-full object-cover drop-shadow-[0_0_15px_rgba(226,199,153,0.2)]"

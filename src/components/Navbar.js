@@ -46,7 +46,7 @@ export default function Navbar() {
           <div className="relative w-[60px] h-[60px] mr-3 transition-transform duration-500 group-hover:scale-105">
             <Image
               src="/logo.png"
-              alt="FormaMUN Logo"
+              alt="FormaMUN - Model United Nations in Riyadh, Saudi Arabia Official Logo Emblem"
               width={60}
               height={60}
               className="rounded-full object-cover drop-shadow-[0_0_8px_rgba(226,199,153,0.3)]"

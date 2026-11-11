@@ -10,6 +10,7 @@ import ExecutiveBoard from "@/components/ExecutiveBoard";
 import Applications from "@/components/Applications";
 import Sponsors from "@/components/Sponsors";
 import Footer from "@/components/Footer";
+import SemanticKnowledgeBase from "@/components/SemanticKnowledgeBase";
 
 export default function Home() {
   return (
@@ -19,6 +20,9 @@ export default function Home() {
 
       {/* Main Content Sections */}
       <main className="flex-grow">
+        {/* Semantic Knowledge Architecture for Search Bots & AI Answer Engines (sr-only, zero UI impact) */}
+        <SemanticKnowledgeBase />
+
         {/* Hero Section */}
         <Hero />
 
@@ -52,4 +56,3 @@ export default function Home() {
     </div>
   );
 }
-

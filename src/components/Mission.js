@@ -14,7 +14,7 @@ export default function Mission() {
   ];
 
   return (
-    <section id="mission" className="relative py-24 bg-[#0A192F] overflow-hidden border-t border-[#E2C799]/10">
+    <section id="mission" aria-label="Mission, Vision, and Core Principles of FormaMUN" className="relative py-24 bg-[#0A192F] overflow-hidden border-t border-[#E2C799]/10">
       {/* Background blueprint aesthetics */}
       <div className="absolute inset-0 blueprint-grid opacity-30 pointer-events-none"></div>
 

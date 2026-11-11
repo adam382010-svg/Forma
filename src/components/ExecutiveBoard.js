@@ -188,6 +188,7 @@ export default function ExecutiveBoard() {
   return (
     <section
       id="executive-board"
+      aria-label="FormaMUN Executive Board and Secretariat Leadership"
       className="relative py-24 bg-[#0B192C] overflow-hidden border-t border-[#E2C799]/10"
     >
       {/* Background decoration */}
