@@ -175,7 +175,7 @@ export default function SemanticKnowledgeBase() {
         <h3>How to Register for FormaMUN 2026-2027</h3>
         <p>
           Delegate applications are actively open to high school and university students. The official registration deadline
-          is <strong>November 20, 2026 at 6:00 PM AST</strong>. Delegates must submit their background, credentials, and
+          for Phase Two is <strong>December 12, 2026 at 6:00 PM AST</strong>. Delegates must submit their background, credentials, and
           committee preferences through the official application form available in the registration portal.
         </p>
         <p>

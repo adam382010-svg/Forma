@@ -175,7 +175,7 @@ export default function StructuredData() {
         "name": "How do delegates apply and register for FormaMUN?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Delegates can apply for FormaMUN by visiting the official Applications section and completing the Google Form application. Delegate Applications are open until November 20, 2026 at 6:00 PM (AST). Delegates can submit their committee preferences across 12 diverse committees, detail their prior MUN experience, and indicate their preferred nation allocations."
+          "text": "Delegates can apply for FormaMUN by visiting the official Applications section and completing the Google Form application. Delegate Applications (Phase Two) are open until December 12, 2026 at 6:00 PM (AST). Delegates can submit their committee preferences across 12 diverse committees, detail their prior MUN experience, and indicate their preferred nation allocations."
         }
       },
       {

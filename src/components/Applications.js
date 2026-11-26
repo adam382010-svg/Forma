@@ -5,36 +5,42 @@ import { Mail, Instagram, Clock, AlertCircle } from "lucide-react";
 
 export default function Applications() {
   const [timeLeft, setTimeLeft] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
-  const [isExpired, setIsExpired] = useState(false);
+  const [appStatus, setAppStatus] = useState("upcoming"); // "upcoming" | "active" | "closed"
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
     setMounted(true);
 
-    const calculateTimeLeft = () => {
-      // Target: November 20, 2026, 6:00 PM Riyadh Time / AST (UTC+3)
-      const targetDate = new Date("2026-11-20T18:00:00+03:00").getTime();
+    const updateApplicationState = () => {
+      // Phase 2 Schedule:
+      // Start: November 27, 2026 at 6:00 PM Riyadh Time / AST (UTC+3)
+      // Deadline: December 12, 2026 at 6:00 PM Riyadh Time / AST (UTC+3)
+      const phase2Start = new Date("2026-11-27T18:00:00+03:00").getTime();
+      const phase2End = new Date("2026-12-12T18:00:00+03:00").getTime();
       const now = new Date().getTime();
-      const difference = targetDate - now;
 
-      if (difference <= 0) {
-        setIsExpired(true);
+      if (now < phase2Start) {
+        setAppStatus("upcoming");
         return { days: 0, hours: 0, minutes: 0, seconds: 0 };
+      } else if (now >= phase2End) {
+        setAppStatus("closed");
+        return { days: 0, hours: 0, minutes: 0, seconds: 0 };
+      } else {
+        setAppStatus("active");
+        const difference = phase2End - now;
+        return {
+          days: Math.floor(difference / (1000 * 60 * 60 * 24)),
+          hours: Math.floor((difference / (1000 * 60 * 60)) % 24),
+          minutes: Math.floor((difference / 1000 / 60) % 60),
+          seconds: Math.floor((difference / 1000) % 60),
+        };
       }
-
-      setIsExpired(false);
-      return {
-        days: Math.floor(difference / (1000 * 60 * 60 * 24)),
-        hours: Math.floor((difference / (1000 * 60 * 60)) % 24),
-        minutes: Math.floor((difference / 1000 / 60) % 60),
-        seconds: Math.floor((difference / 1000) % 60),
-      };
     };
 
-    setTimeLeft(calculateTimeLeft());
+    setTimeLeft(updateApplicationState());
 
     const timer = setInterval(() => {
-      setTimeLeft(calculateTimeLeft());
+      setTimeLeft(updateApplicationState());
     }, 1000);
 
     return () => clearInterval(timer);
@@ -43,11 +49,14 @@ export default function Applications() {
   const applicationLinks = [
     {
       title: "Delegate Applications",
-      url: "https://docs.google.com/forms/d/1M-ti_vXoRLQUJ8MNVW4USn_gY25_hTRCdlrmvkyMIoI/viewform",
+      url: "https://docs.google.com/forms/d/1CxXOHDJ5yGRbC9weV6AJl3EFbeaze1rGQESco0Fxv5Y/viewform?pli=1&pli=1&edit_requested=true",
     },
   ];
 
-  const closed = mounted && isExpired;
+  const currentStatus = mounted ? appStatus : "upcoming";
+  const isActive = currentStatus === "active";
+  const isClosed = currentStatus === "closed";
+  const isUpcoming = currentStatus === "upcoming";
 
   return (
     <section id="applications" aria-label="FormaMUN Delegate Applications and Registration Portal - Best Model United Nations in Riyadh and Saudi Arabia" className="relative py-24 bg-[#0B192C] overflow-hidden border-t border-[#E2C799]/10">
@@ -62,12 +71,18 @@ export default function Applications() {
             Registration
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-white tracking-wide mt-2 font-bold drop-shadow-md">
-            {closed ? "DELEGATE APPLICATIONS ARE CLOSED" : "DELEGATE APPLICATIONS ARE OUT NOW!"}
+            {isActive
+              ? "PHASE TWO IS OUT!"
+              : isClosed
+              ? "DELEGATE APPLICATIONS ARE CLOSED"
+              : "DELEGATE APPLICATIONS ARE CLOSED"}
           </h2>
           <p className="font-sans text-slate-300 text-sm md:text-base mt-4 max-w-2xl mx-auto leading-relaxed">
-            {closed
-              ? "The delegate application deadline for FormaMUN 2026 has passed. Follow our official platforms for upcoming announcements and future opportunities."
-              : "Apply now to represent your assigned nation as a delegate at FormaMUN 2026. Submit your application below before the deadline."}
+            {isActive
+              ? "Apply now to represent your assigned nation as a delegate at FormaMUN 2026-2027. Submit your Phase Two application below before the deadline."
+              : isClosed
+              ? "The Phase Two delegate application deadline for FormaMUN 2026-2027 has passed. Follow our official platforms for upcoming announcements and future opportunities."
+              : "Phase One delegate applications have concluded. Phase Two delegate applications will open on November 27, 2026 at 6:00 PM (AST)."}
           </p>
           <div className="w-16 h-[1px] bg-[#E2C799] mx-auto mt-4 opacity-55"></div>
         </div>
@@ -80,18 +95,25 @@ export default function Applications() {
             <div className="absolute bottom-0 left-0 w-3 h-3 border-b border-l border-[#E2C799]/40"></div>
 
             <div className="flex items-center justify-center gap-2 mb-4 text-[#E2C799]">
-              {closed ? (
+              {isActive ? (
+                <>
+                  <Clock className="w-4 h-4 animate-pulse" />
+                  <span className="font-mono text-xs uppercase tracking-[0.25em] font-semibold">
+                    Applications Close: December 12 at 6:00 PM (AST)
+                  </span>
+                </>
+              ) : isClosed ? (
                 <>
                   <AlertCircle className="w-4 h-4 text-red-400" />
                   <span className="font-mono text-xs uppercase tracking-[0.25em] font-semibold text-red-400">
-                    Applications Closed: November 20 at 6:00 PM (AST)
+                    Applications Closed: December 12 at 6:00 PM (AST)
                   </span>
                 </>
               ) : (
                 <>
-                  <Clock className="w-4 h-4 animate-pulse" />
-                  <span className="font-mono text-xs uppercase tracking-[0.25em] font-semibold">
-                    Applications Close: November 20 at 6:00 PM (AST)
+                  <Clock className="w-4 h-4 text-[#E2C799]" />
+                  <span className="font-mono text-xs uppercase tracking-[0.25em] font-semibold text-[#E2C799]">
+                    Phase Two Opens: November 27 at 6:00 PM (AST)
                   </span>
                 </>
               )}
@@ -107,11 +129,11 @@ export default function Applications() {
                 <div
                   key={index}
                   className={`flex flex-col items-center p-3 sm:p-4 rounded-lg bg-[#0A192F]/90 border ${
-                    closed ? "border-slate-800 opacity-60" : "border-[#E2C799]/15"
+                    !isActive ? "border-slate-800 opacity-60" : "border-[#E2C799]/15"
                   } shadow-inner`}
                 >
                   <span className={`font-serif text-2xl sm:text-4xl font-extrabold tracking-tight ${
-                    closed ? "text-slate-400" : "text-[#E2C799]"
+                    !isActive ? "text-slate-400" : "text-[#E2C799]"
                   }`}>
                     {String(item.value).padStart(2, "0")}
                   </span>
@@ -127,20 +149,7 @@ export default function Applications() {
           <div className="flex justify-center w-full mb-12">
             <div className="w-full max-w-md">
               {applicationLinks.map((app, idx) =>
-                closed ? (
-                  <div
-                    key={idx}
-                    className="group relative p-8 bg-[#060E1A]/60 border border-slate-800/80 shadow-lg flex flex-col justify-between items-center text-center min-h-[170px] opacity-60 cursor-not-allowed select-none rounded-lg"
-                  >
-                    <h3 className="font-serif text-2xl font-bold text-slate-400 mb-6">
-                      {app.title}
-                    </h3>
-
-                    <div className="w-full py-3.5 px-4 bg-slate-800/40 border border-slate-700/50 text-slate-400 font-serif text-sm tracking-widest font-bold uppercase text-center rounded">
-                      APPLICATIONS CLOSED
-                    </div>
-                  </div>
-                ) : (
+                isActive ? (
                   <a
                     key={idx}
                     href={app.url}
@@ -156,6 +165,19 @@ export default function Applications() {
                       APPLY NOW
                     </div>
                   </a>
+                ) : (
+                  <div
+                    key={idx}
+                    className="group relative p-8 bg-[#060E1A]/60 border border-slate-800/80 shadow-lg flex flex-col justify-between items-center text-center min-h-[170px] opacity-60 cursor-not-allowed select-none rounded-lg"
+                  >
+                    <h3 className="font-serif text-2xl font-bold text-slate-400 mb-6">
+                      {app.title}
+                    </h3>
+
+                    <div className="w-full py-3.5 px-4 bg-slate-800/40 border border-slate-700/50 text-slate-400 font-serif text-sm tracking-widest font-bold uppercase text-center rounded">
+                      {isUpcoming ? "OPENS NOV 27 AT 6:00 PM" : "APPLICATIONS CLOSED"}
+                    </div>
+                  </div>
                 )
               )}
             </div>
