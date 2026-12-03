@@ -131,7 +131,15 @@ export default function StructuredData() {
       "priceCurrency": "SAR",
       "availability": "https://schema.org/InStock",
       "validFrom": "2026-11-11"
-    }
+    },
+    "sponsor": [
+      { "@type": "Organization", "name": "Almarai" },
+      { "@type": "Organization", "name": "Kinza" },
+      { "@type": "Organization", "name": "KDD" },
+      { "@type": "Organization", "name": "Red Bull" },
+      { "@type": "Organization", "name": "Zoi Ice Tea" },
+      { "@type": "Organization", "name": "Al Batal" }
+    ]
   };
 
   const faqSchema = {
