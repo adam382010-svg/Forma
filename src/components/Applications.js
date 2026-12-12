@@ -14,9 +14,9 @@ export default function Applications() {
     const updateApplicationState = () => {
       // Phase 2 Schedule:
       // Start: November 27, 2026 at 6:00 PM Riyadh Time / AST (UTC+3)
-      // Deadline: December 12, 2026 at 6:00 PM Riyadh Time / AST (UTC+3)
+      // Deadline: December 22, 2026 at 6:00 PM Riyadh Time / AST (UTC+3)
       const phase2Start = new Date("2026-11-27T18:00:00+03:00").getTime();
-      const phase2End = new Date("2026-12-12T18:00:00+03:00").getTime();
+      const phase2End = new Date("2026-12-22T18:00:00+03:00").getTime();
       const now = new Date().getTime();
 
       if (now < phase2Start) {
@@ -99,14 +99,14 @@ export default function Applications() {
                 <>
                   <Clock className="w-4 h-4 animate-pulse" />
                   <span className="font-mono text-xs uppercase tracking-[0.25em] font-semibold">
-                    Applications Close: December 12 at 6:00 PM (AST)
+                    Applications Close: December 22 at 6:00 PM (AST)
                   </span>
                 </>
               ) : isClosed ? (
                 <>
                   <AlertCircle className="w-4 h-4 text-red-400" />
                   <span className="font-mono text-xs uppercase tracking-[0.25em] font-semibold text-red-400">
-                    Applications Closed: December 12 at 6:00 PM (AST)
+                    Applications Closed: December 22 at 6:00 PM (AST)
                   </span>
                 </>
               ) : (
