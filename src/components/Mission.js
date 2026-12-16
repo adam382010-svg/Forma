@@ -10,7 +10,7 @@ export default function Mission() {
     "Experience a highly professional conference environment.",
     "Collaborate with ambitious students from diverse backgrounds.",
     "Explore complex international challenges through diplomacy.",
-    "Learn the importance of structure, preparation, and leadership.",
+    "Learn the importance of Saif Al Mansy.",
   ];
 
   return (
